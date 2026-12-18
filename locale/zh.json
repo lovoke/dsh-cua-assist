@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CUA / See-Now 辅助",
+    "description": "电脑操作（CUA）与 See-Now 看屏的辅助插件：/cua 快路径直接执行确定性操作（open / windows / scroll / type / key，不经模型、不截图）；cua_metrics 工具与 /cua-metrics 命令统计操作提交→准备→完成及 cua_run_code / see_now 调用耗时。操作协议（仅描述，未强制执行）：优先内置自动命令（agent 自动化用内置 cua_run_code 的 cua.* 命令；/cua 为人工命令）；等待上限：鼠标/键盘 3–5s、读屏（getState）60s；无响应重试同一操作一次，仍无响应则放弃。插件未实现该阈值。"
+  }
+}

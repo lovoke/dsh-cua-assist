@@ -1,0 +1,4 @@
+- insert:
+    - id: cua-assist
+      name: 'dsh-cua-assist'
+      config: {}

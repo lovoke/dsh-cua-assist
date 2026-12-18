@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CUA / See-Now assist",
+    "description": "Helper for computer-use and See-Now: the /cua fast path runs deterministic actions (open, windows, scroll, type, key) without the model or a screenshot; the cua_metrics tool and /cua-metrics command report submit→prepare→finish latency and cua_run_code / see_now call durations. Operation protocol (description only, not enforced): prefer built-in automatic commands (agent automation uses built-in cua_run_code cua.* commands; /cua is a human command); wait limits: mouse/keyboard 3–5s, screen reading (getState) 60s; retry the same operation once on no response, then abandon it. The plugin does not implement this threshold."
+  }
+}

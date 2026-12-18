@@ -1,0 +1,32 @@
+{
+  "name": "dsh-cua-assist",
+  "version": "0.2.2",
+  "type": "module",
+  "description": "CUA / See-Now 辅助插件：/cua 是人工快路径（不经过模型、不截图）；CUA/See-Now 耗时统计（cua_metrics 工具与 /cua-metrics 命令）。操作协议（仅描述，未强制执行）：优先内置自动命令（agent 自动化用内置 cua_run_code 的 cua.* 命令；/cua 为人工命令）；等待上限：鼠标/键盘 3–5s、读屏（getState）60s；无响应重试同一操作一次，仍无响应则放弃。插件未实现该阈值。",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "computer-use",
+    "cua",
+    "see-now",
+    "metrics"
+  ]
+}

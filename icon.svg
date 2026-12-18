@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="CUA / See-Now assist">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#1f3b57"/>
+  <path d="M14 12l20 11-8 3-3 8z" fill="#f4f7fa"/>
+  <circle cx="43" cy="41" r="11" fill="none" stroke="#8fd3b6" stroke-width="3.5"/>
+  <path d="M43 35v6l4 3" fill="none" stroke="#8fd3b6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="43" cy="41" r="2" fill="#8fd3b6"/>
+</svg>
